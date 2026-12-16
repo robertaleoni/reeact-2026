@@ -723,8 +723,13 @@ fieldset[hidden]{display:none}
 .lp-tools { display:flex; align-items:center; gap:14px }
 .lp-top .burger--lp { display:flex !important }
 .burger--lp span { background:#fff }
-.menu--lp { position:absolute; z-index:5; right:clamp(22px,4vw,56px); top:clamp(76px,8vw,104px);
+.menu--lp { position:absolute; z-index:61; right:clamp(22px,4vw,56px); top:clamp(76px,8vw,104px);
   width:min(320px,calc(100% - 44px)); background:var(--white); border-radius:4px;
   box-shadow:0 18px 40px rgba(12,34,52,.28) }
 .menu--lp[data-open="1"] { display:block !important }
 .menu--lp .menu-in { border-bottom:0; padding:6px 22px 16px; max-width:none }
+
+/* Homepage: after the cover, the burger and its menu stay in reach */
+body.lp-past .burger--lp { position:fixed; z-index:1001; top:14px; right:14px; width:46px; height:46px;
+  align-items:center; border-radius:50%; background:var(--blue-dk); box-shadow:0 6px 18px rgba(12,34,52,.25) }
+body.lp-past .menu--lp { position:fixed; z-index:1001; top:70px; right:14px }

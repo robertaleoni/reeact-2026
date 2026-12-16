@@ -12,6 +12,13 @@
     });
   });
 
+  /* Homepage: once the cover has scrolled away, the cover burger floats top right */
+  var lp=document.querySelector('.landing'), lpb=document.getElementById('lpburger');
+  if(lp&&lpb){
+    var past=function(){ document.body.classList.toggle('lp-past', lp.getBoundingClientRect().bottom < 70); };
+    window.addEventListener('scroll', past, {passive:true}); window.addEventListener('resize', past); past();
+  }
+
   /* ---- price estimator: same tables and rules as the original quote wizard ---- */
   var box=document.getElementById('est');
   if(!box) return;
