@@ -1074,3 +1074,7 @@ a[href^="tel:"]{white-space:nowrap}
 /* Banner blu: pulsante e riga preventivo allineati a destra su desktop */
 .cta-act{align-items:flex-end;text-align:right}
 @media(max-width:820px){.cta-act{align-items:flex-start;text-align:left}}
+/* Copertina: "Ask for a quote" come pulsante secondario con bordo bianco */
+.lp-go .btn--ghost{background:rgba(16,51,74,.35);border:1.5px solid rgba(255,255,255,.9);color:#fff}
+.lp-go .btn--ghost:hover{background:rgba(255,255,255,.14);border-color:#fff}
+.lp-go .btn--hero{border-width:1.5px}
