@@ -324,7 +324,7 @@
        badEmail:'Questa email non sembra corretta.'}
     : {back:'Back', step:'Question %1 of %2', again:'Start again', go:'Continue',
        when:'When do you need it?', skip:'Not sure yet',
-       sunNote:'Sundays and bank holidays carry a £50 surcharge, and those dates are marked. Visits before 9am or after 6pm are £25 — tell us and we will add it to the quote.',
+       sunNote:'Sundays and bank holidays carry a £50 surcharge, and those dates are marked. Visits before 9am or after 6pm are £25: tell us and we will add it to the quote.',
        slot:'Pick a time', slots:['Morning, 9am to 12pm','Afternoon, 12pm to 3pm','Late afternoon, 3pm to 6pm'],
        bh:'Bank holiday +£50', sunday:'Sunday +£50',
        where:'Property address or postcode', email:'Your email',
@@ -333,7 +333,7 @@
        doneP:'We have your enquiry and will come back to you by email within 48 hours.',
        restart:'Send another enquiry',
        failH:'That did not send.',
-       failP:'Something blocked the message on its way to us. Nothing is lost — copy the details below and send them to us by email.',
+       failP:'Something blocked the message on its way to us. Nothing is lost: copy the details below and send them to us by email.',
        failBtn:'Copy these details', copied:'Copied', price:'Indicative price',
        needWhere:'Please give the address or postcode.', needEmail:'Please give your email.',
        badEmail:'That does not look like an email address.'};
