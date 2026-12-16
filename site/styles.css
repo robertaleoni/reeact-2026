@@ -913,3 +913,6 @@ body.has-wa .ital{bottom:88px}
 .lang--dark a{color:#E4EEF4}
 .guide .g-k{color:#7A5E1F}
 .fine{font-size:.78rem}
+/* larger section labels (16 dic) */
+.kicker{font-size:.86rem;letter-spacing:.12em}
+.guide .g-k{font-size:.84rem;letter-spacing:.12em}
