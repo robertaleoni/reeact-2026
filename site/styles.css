@@ -1100,3 +1100,4 @@ a[href^="tel:"]{white-space:nowrap}
 .sv-offer{margin-top:14px !important;font-weight:600;color:var(--ink) !important}
 @media(max-width:900px){.sv-cards,.sv-aud-cards{grid-template-columns:1fr}}
 .sv-more-link{margin:18px 0 0;text-align:center}
+.sv-more .sv-more-link{margin-top:32px}
