@@ -916,3 +916,27 @@ body.has-wa .ital{bottom:88px}
 /* larger section labels (16 dic) */
 .kicker{font-size:.86rem;letter-spacing:.12em}
 .guide .g-k{font-size:.84rem;letter-spacing:.12em}
+
+/* ===== Spacing system (16 dic): one scale for the whole site =====
+   section gap 88/64, title to content 28, content to CTA 32, card gap 20 */
+:root{--sp-sec:clamp(64px,7vw,88px);--sp-title:28px;--sp-cta:32px;--sp-card:20px}
+/* home */
+.home-k{margin-top:var(--sp-sec)}
+.home-h{margin-bottom:var(--sp-title)}
+.aud-cards,.svc-grid,.steps3{gap:var(--sp-card)}
+.svc-grid{gap:1px}
+.svc-grid + .svc-note{margin-top:20px}
+.svc-offer{margin-top:10px}
+.svc-cta{margin-top:var(--sp-cta)}
+.stats{margin-bottom:0}
+.home-band{margin-top:var(--sp-sec);padding-bottom:var(--sp-sec)}
+.home-band > .home-k:first-of-type{margin-top:calc(var(--sp-sec) - 8px)}
+.cta-band{margin-top:var(--sp-sec);margin-bottom:var(--sp-sec)}
+/* inner pages */
+.h1-page{margin-bottom:18px}
+.lead{margin-bottom:36px}
+.sec-h{margin-top:52px;margin-bottom:16px}
+.sec-more{margin-top:20px}
+.list{gap:12px}
+.pcard,.ptab{margin-bottom:32px}
+.who-facts{margin-top:36px}
