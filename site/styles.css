@@ -1078,3 +1078,5 @@ a[href^="tel:"]{white-space:nowrap}
 .lp-go .btn--ghost{background:rgba(16,51,74,.35);border:1.5px solid rgba(255,255,255,.9);color:#fff}
 .lp-go .btn--ghost:hover{background:rgba(255,255,255,.14);border-color:#fff}
 .lp-go .btn--hero{border-width:1.5px}
+.cta-band{align-items:center}
+.cta-act{justify-content:center}
