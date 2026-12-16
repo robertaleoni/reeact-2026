@@ -905,3 +905,11 @@ body.has-wa .ital{bottom:88px}
   .sf-bottom span{flex-basis:100%}
 }
 .sitefoot--dark .sf-in{padding-bottom:92px}
+
+/* ===== Legibility pass 2 (16 dic): small labels on inner pages and guide label ===== */
+.who-fact span{font-size:.74rem;color:var(--body)}
+.side-foot{font-size:.72rem;color:#E4EEF4}
+.lang a{font-size:.7rem;color:var(--body)}
+.lang--dark a{color:#E4EEF4}
+.guide .g-k{color:#7A5E1F}
+.fine{font-size:.78rem}
