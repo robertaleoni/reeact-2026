@@ -856,3 +856,26 @@ a.hsvc:hover i { text-decoration:underline }
 .rev blockquote::before{content:"\201C";display:block;font-size:2.2rem;line-height:.8;color:var(--brass);margin-bottom:6px}
 .rev figcaption{margin-top:auto;font-size:.86rem;color:var(--body)}
 .rev figcaption b{display:block;color:var(--ink);font-weight:600}
+
+/* ===== Section differentiation (16 dic) ===== */
+/* full-bleed tinted band for reviews */
+.home-band{position:relative;margin-top:56px;padding:8px 0 44px;background:#EAF0F4;
+  box-shadow:0 0 0 100vmax #EAF0F4;clip-path:inset(0 -100vmax)}
+.home-band > .home-k:first-of-type{margin-top:40px}
+/* reviews: no boxes, quote style */
+.rev{background:none;border:0;border-left:3px solid var(--brass);border-radius:0;padding:4px 0 4px 22px}
+.rev blockquote{font-style:italic;font-size:1.12rem}
+.rev blockquote::before{display:none}
+.revs{gap:28px}
+/* steps: no cards, numbered with a rule */
+.steps3 li{background:none;border:0;border-radius:0;box-shadow:none;padding:16px 0 0;border-top:2px solid var(--ink)}
+.steps3 li::before{font-size:2.4rem}
+.steps3{gap:28px}
+/* floating WhatsApp */
+.wa-fab{position:fixed;right:20px;bottom:20px;z-index:59;width:56px;height:56px;border-radius:50%;
+  background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 18px rgba(0,0,0,.22);transition:transform .15s}
+.wa-fab:hover{transform:scale(1.06)}
+.wa-fab svg{width:30px;height:30px}
+body.has-wa .ital{bottom:88px}
+@media(max-width:560px){ .wa-fab{right:16px;bottom:16px;width:52px;height:52px} body.has-wa .ital{bottom:80px} }
