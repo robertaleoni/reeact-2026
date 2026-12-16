@@ -811,3 +811,7 @@ a.hsvc:hover i { text-decoration:underline }
 /* offer under the price buttons, one line */
 .svc-cta + .offer-chip { display:inline-block; margin:14px 0 0; padding:8px 14px; font-size:.9rem }
 .svc-cta + .offer-chip b { display:inline }
+.svc-cta { gap:11px 24px }
+.txt-link { color:var(--ink); font-weight:600; text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1px }
+.txt-link:hover { color:var(--brass) }
+.svc-note b { color:var(--ink) }
