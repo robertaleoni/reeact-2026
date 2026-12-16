@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prenota un check-in o un check-out — Reeact Inventories</title>
+<meta name="description" content="Richiedi una data per un inventario, un check-in, un check-out o un'ispezione intermedia in qualsiasi zona di Londra.">
+<link rel="canonical" href="https://reeactinventories.com/it/prenota.html">
+<link rel="alternate" hreflang="en" href="https://reeactinventories.com/book.html">
+<link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/prenota.html">
+<link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/book.html">
+<link rel="icon" href="../images/1dbe64dccbed.png">
+<link rel="stylesheet" href="../styles.css">
+<meta property="og:title" content="Prenota un check-in o un check-out — Reeact Inventories">
+<meta property="og:description" content="Richiedi una data per un inventario, un check-in, un check-out o un'ispezione intermedia in qualsiasi zona di Londra.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reeactinventories.com/it/prenota.html">
+<meta property="og:locale" content="it_IT">
+</head>
+<body>
+<div class="shell">
+<aside class="side">
+  <div class="side-bg"></div>
+  <a class="brand" href="index.html" aria-label="Reeact Inventories">
+    <img class="lockup" src="../images/6a2f49e7e95f.png" width="300" height="60"
+         alt="Reeact Inventories — Ispezioni immobiliari · Londra">
+  </a>
+  <div class="pitch"><div class="abroad abroad--line"><p>Lo stesso documento, da qualunque parte tu stia.</p></div></div>
+  <div class="side-badges">
+    <span><img src="../images/c08622a2cf16.png" width="120" height="34" loading="lazy" alt="Association of Independent Inventory Clerks"></span>
+    <span><img src="../images/4f6e188c2ee3.png" width="120" height="34" loading="lazy" alt="The Property Ombudsman"></span>
+  </div>
+  <div class="side-foot">
+    <span>Tempi rapidi</span><span>Membro AIIC</span><span>Assicurati e indipendenti</span><span>Inglese e italiano</span>
+  </div>
+</aside>
+<main class="main">
+<div class="bar">
+  <a class="homebtn" href="index.html" title="I nostri servizi" aria-label="I nostri servizi">
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7"
+         stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M9.8 20v-5.4h4.4V20"/>
+    </svg>
+  </a>
+  <h2>Check-out</h2>
+  <nav class="nav" aria-label="Sito"><a href="index.html">Home</a><a href="../it/servizi.html">Servizi</a><a href="../it/tariffe.html">Tariffe</a><a href="../it/come-funziona.html">Come funziona</a><a href="../it/domande-frequenti.html">Domande frequenti</a><a href="../it/chi-siamo.html">Chi siamo</a><a href="../it/contatti.html">Contattaci</a></nav>
+  <div class="lang" role="group" aria-label="Language">
+    <a href="../book.html"  hreflang="en">EN</a><a href="../it/prenota.html" aria-current="true" hreflang="it">IT</a>
+  </div>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Vai a">
+    <span></span><span></span><span></span>
+  </button>
+</div>
+<div class="menu" id="menu" hidden>
+  <nav class="menu-in" aria-label="Sito">
+    <p class="menu-k">Vai a</p>
+    <a href="index.html">Home</a><a href="../it/servizi.html">Servizi</a><a href="../it/tariffe.html">Tariffe</a><a href="../it/come-funziona.html">Come funziona</a><a href="../it/domande-frequenti.html">Domande frequenti</a><a href="../it/chi-siamo.html">Chi siamo</a><a href="../it/contatti.html">Contattaci</a>
+    <p class="menu-k menu-k--2">Sono</p>
+    <a href="../it/per-agenzie.html">Un agente immobiliare o costruttore</a><a href="../it/per-proprietari.html">Un proprietario</a><a href="../it/per-inquilini.html">Un inquilino</a>
+  </nav>
+</div>
+<div class="stage">
+<section class="view on">
+<p class="kicker">Prenotazione</p>
+<h1 class="h1-page">Prenota il check-in o il check-out</h1>
+<p class="lead">Scegli una data e un orario. È una richiesta, non uno slot confermato: lo verifichiamo con il proprietario o l'agenzia e ti rispondiamo.</p>
+<form class="bk form" id="bkForm" action="https://formspree.io/f/xbgyrgqy" method="POST">
+  <input type="hidden" name="_subject" value="Booking request — reeactinventories.com">
+  <input type="hidden" name="form" value="booking">
+  <fieldset><legend class="bk-step">Quale appuntamento?</legend><div class="wiz-opts bk-kinds"><label class="opt"><input type="radio" name="visit" value="Check-in"><span>Check-in</span></label><label class="opt"><input type="radio" name="visit" value="Check-out" checked><span>Check-out</span></label></div></fieldset>
+  <p class="bk-step" id="bkDateLabel" hidden>Scegli una data</p>
+  <div class="cal" id="bkCal" hidden></div>
+  <div class="field" id="bkDateField"><label for="bkDate">Scegli una data</label><input id="bkDate" name="date" type="date" required></div>
+  <p class="cal-note">Le domeniche e i giorni festivi sono evidenziati. Spesso possiamo venire lo stesso, ma quelle date le confermiamo prima con il proprietario o l'agenzia.</p>
+  <p class="cal-chosen" id="bkDateOut" aria-live="polite"></p>
+  <fieldset><legend class="bk-step">Scegli un orario</legend><div class="wiz-opts"><label class="opt"><input type="radio" name="slot" value="Mattina, 9–12" checked><span>Mattina, 9–12</span></label><label class="opt"><input type="radio" name="slot" value="Pomeriggio, 12–15"><span>Pomeriggio, 12–15</span></label><label class="opt"><input type="radio" name="slot" value="Tardo pomeriggio, 15–18"><span>Tardo pomeriggio, 15–18</span></label></div></fieldset>
+  <div class="field"><label for="bkName">Il tuo nome</label><input id="bkName" name="name" required autocomplete="name"></div>
+  <div class="field"><label for="bkEmail">La tua email</label><input id="bkEmail" name="email" type="email" required autocomplete="email"></div>
+  <div class="field"><label for="bkAddr">Indirizzo dell'immobile</label><input id="bkAddr" name="address" required></div>
+  <button class="btn btn--solid" type="submit">Richiedi questo slot</button>
+  <p class="fine">Utilizziamo i tuoi dati esclusivamente per rispondere alla tua richiesta. Il lavoro viene fissato al ricevimento del pagamento, salvo condizioni già concordate.</p>
+</form>
+<div class="cta-row"><a class="btn btn--line" href="../it/tariffe.html">Tariffe</a><a class="btn btn--solid" href="../it/contatti.html">Richiedi un preventivo</a></div>
+</section>
+</div>
+<footer class="sitefoot">
+  <div class="sf-in">
+    <nav class="sf-nav" aria-label="Pie di pagina"><a href="index.html">Home</a><a href="../it/servizi.html">Servizi</a><a href="../it/tariffe.html">Tariffe</a><a href="../it/come-funziona.html">Come funziona</a><a href="../it/domande-frequenti.html">Domande frequenti</a><a href="../it/chi-siamo.html">Chi siamo</a><a href="../it/contatti.html">Contattaci</a>
+      <a href="../it/recensione.html">Lascia una recensione</a>
+    </nav>
+    <p class="sf-c">Reeact Inventories · <a href="mailto:info@reeactinventories.com">info@reeactinventories.com</a>
+      · <a href="../book.html" hreflang="en">English</a></p>
+  </div>
+</footer>
+</main>
+</div>
+<script src="../app.js" defer></script>
+</body>
+</html>
