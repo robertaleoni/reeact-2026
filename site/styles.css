@@ -844,3 +844,5 @@ a.hsvc:hover i { text-decoration:underline }
   .lp-badges{padding-bottom:28px}
 }
 @media(max-width:640px){ .landing{min-height:auto} }
+.svc-grid + .svc-note{max-width:none;font-size:.88rem}
+.svc-offer{margin:8px 0 0;font-size:.92rem;font-weight:600;color:var(--ink)}
