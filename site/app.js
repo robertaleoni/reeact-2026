@@ -2,11 +2,14 @@
    Two small things: the mobile menu, and the price estimator on the contact page.
    Every page reads and works with this file blocked. */
 (function(){
-  var b=document.getElementById('burger'), m=document.getElementById('menu');
-  if(b&&m) b.addEventListener('click',function(){
-    var open=m.hasAttribute('data-open');
-    if(open){ m.removeAttribute('data-open'); m.hidden=true; b.setAttribute('aria-expanded','false'); }
-    else { m.setAttribute('data-open','1'); m.hidden=false; b.setAttribute('aria-expanded','true'); }
+  /* Every burger opens the menu it names in aria-controls (bar menu, homepage cover menu) */
+  [].forEach.call(document.querySelectorAll('.burger[aria-controls]'),function(b){
+    var m=document.getElementById(b.getAttribute('aria-controls'));
+    if(m) b.addEventListener('click',function(){
+      var open=m.hasAttribute('data-open');
+      if(open){ m.removeAttribute('data-open'); m.hidden=true; b.setAttribute('aria-expanded','false'); }
+      else { m.setAttribute('data-open','1'); m.hidden=false; b.setAttribute('aria-expanded','true'); }
+    });
   });
 
   /* ---- price estimator: same tables and rules as the original quote wizard ---- */
