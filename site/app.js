@@ -157,8 +157,8 @@
   bar.className = 'itbar';
   bar.innerHTML =
     '<div class="itbar-t"><b>Parliamo italiano.</b>' +
-    '<span>Italian owner, or managing a London property from Italy? Write to us in Italian and we will answer in Italian.</span></div>' +
-    '<a class="btn btn--solid" href="it/contatti.html" hreflang="it">Scrivici</a>' +
+    '<span>Hai un immobile a Londra o lo gestisci dall\'Italia? Scrivici in italiano, ti rispondiamo in italiano.</span></div>' +
+    '<a class="btn btn--solid" href="it/contatti.html" hreflang="it">Scrivici in italiano</a>' +
     '<button type="button" aria-label="Chiudi">&times;</button>';
   function done(){
     bar.removeAttribute('data-on');
