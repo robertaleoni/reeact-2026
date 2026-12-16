@@ -846,3 +846,6 @@ a.hsvc:hover i { text-decoration:underline }
 @media(max-width:640px){ .landing{min-height:auto} }
 .svc-grid + .svc-note{max-width:none;font-size:.88rem}
 .svc-offer{margin:8px 0 0;font-size:.92rem;font-weight:600;color:var(--ink)}
+.hsvc-link{margin-top:auto;padding-top:8px;font-size:.86rem;font-weight:600;color:var(--blue);text-decoration:none}
+.hsvc-link:hover{text-decoration:underline}
+@media(min-width:700px){ .hsvc:last-child .hsvc-link{margin:0 0 0 auto;padding:0} }
