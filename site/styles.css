@@ -777,7 +777,7 @@ body.lp-past .menu--lp { position:fixed; z-index:1001; top:70px; right:14px }
 .cta-act { display:flex; flex-direction:column; align-items:flex-start; gap:10px }
 .btn--cta { background:#fff; color:var(--blue-dk); border-color:#fff; font-weight:600; padding-left:26px; padding-right:26px }
 .btn--cta:hover { background:var(--brass); border-color:var(--brass); color:#fff }
-.cta-act span { font-size:.84rem; color:#AFC6D6 }
+.cta-act span { font-size:.84rem; color:#AFC6D6; line-height:1.7 }
 .cta-act span a { color:#fff }
 
 /* ---------- homepage free guide: a separate band, not a service ---------- */
