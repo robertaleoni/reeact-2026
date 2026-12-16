@@ -804,3 +804,7 @@ a.hsvc:hover i { text-decoration:underline }
   background:#F7F3EA; border-radius:3px; font-size:.88rem; color:var(--body) }
 .offer-chip b { color:var(--ink); display:block }
 .svc-cta { display:flex; flex-wrap:wrap; gap:11px; margin-top:20px }
+.svc-grid + .svc-note { max-width:none; margin:12px 0 0; font-size:.86rem }
+.svc-cta { align-items:center }
+.svc-cta .offer-chip { margin-left:auto }
+@media(max-width:700px){ .svc-cta .offer-chip { margin-left:0; flex-basis:100% } }
