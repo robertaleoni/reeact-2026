@@ -765,3 +765,30 @@ body.lp-past .menu--lp { position:fixed; z-index:1001; top:70px; right:14px }
 .steps3 b { font-weight:600; color:var(--ink) }
 .steps3 span { font-size:.95rem; line-height:1.55 }
 .shell--home .guide { margin-top:56px }
+
+/* ---------- homepage closing call to action ---------- */
+.home-links--end { margin-top:16px; justify-content:flex-end }
+.cta-band { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:22px 40px;
+  margin:44px 0 8px; padding:34px clamp(24px,4vw,44px); background:var(--blue-dk); color:#CFE0EB; border-radius:6px }
+.cta-band > div:first-child { flex:1 1 340px }
+.cta-band h2 { font-family:var(--serif); font-weight:400; color:#fff; font-size:clamp(1.4rem,2.2vw,1.8rem);
+  margin:0 0 8px; line-height:1.2 }
+.cta-band p { margin:0; font-size:.98rem; max-width:52ch }
+.cta-act { display:flex; flex-direction:column; align-items:flex-start; gap:10px }
+.btn--cta { background:#fff; color:var(--blue-dk); border-color:#fff; font-weight:600; padding-left:26px; padding-right:26px }
+.btn--cta:hover { background:var(--brass); border-color:var(--brass); color:#fff }
+.cta-act span { font-size:.84rem; color:#AFC6D6 }
+.cta-act span a { color:#fff }
+
+/* ---------- homepage free guide: a separate band, not a service ---------- */
+.guide-band { background:#F1ECE1; border-top:1px solid #E4DCCB; padding:clamp(36px,5vw,60px) clamp(22px,3vw,44px) }
+.guide-band .guide { max-width:60rem; margin:0 auto; padding:0; background:none; border:0; border-radius:0;
+  display:grid; grid-template-columns:1fr 1fr; gap:10px 48px; align-items:start }
+.guide-band .guide > .g-k, .guide-band .guide > .g-h, .guide-band .guide > .g-p { grid-column:1 }
+.guide-band .guide > .g-ask, .guide-band .guide > .g-done { grid-column:2; grid-row:1 / span 3; align-self:center }
+.guide-band .g-k { color:var(--brass) }
+.guide-band .g-h { font-size:clamp(1.35rem,2vw,1.6rem) }
+@media(max-width:760px){
+  .guide-band .guide { grid-template-columns:1fr }
+  .guide-band .guide > .g-ask, .guide-band .guide > .g-done { grid-column:1; grid-row:auto }
+}
