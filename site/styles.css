@@ -30,7 +30,7 @@ button{font:inherit}
 /* ================= landing ================= */
 .landing{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;
   overflow:hidden;color:#fff;isolation:isolate}
-.lp-img{position:absolute;inset:0;z-index:-2;background-image:url('images/218395cf3750.jpg');
+.lp-img{position:absolute;inset:0;z-index:-2;background-image:url('images/218395cf3750-dritta.jpg');
   background-size:cover;background-position:50% 38%}
 .lp-scrim{position:absolute;inset:0;z-index:-1;
   background:linear-gradient(180deg,rgba(12,34,52,.34) 0%,rgba(12,34,52,.12) 28%,rgba(12,34,52,.70) 100%),
