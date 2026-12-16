@@ -1101,3 +1101,7 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:900px){.sv-cards,.sv-aud-cards{grid-template-columns:1fr}}
 .sv-more-link{margin:18px 0 0;text-align:center}
 .sv-more .sv-more-link{margin-top:32px}
+/* why-band: una colonna su tablet e mobile (la regola a 2 colonne sopra la sovrascriveva) */
+@media(max-width:900px){.why-in{grid-template-columns:1fr}}
+/* link testuali: area di tocco più comoda su mobile */
+.txt-link{padding:5px 0}
