@@ -1105,3 +1105,19 @@ a[href^="tel:"]{white-space:nowrap}
 @media(max-width:900px){.why-in{grid-template-columns:1fr}}
 /* link testuali: area di tocco più comoda su mobile */
 .txt-link{padding:5px 0}
+
+/* ===== Menu fisso su desktop ===== */
+/* Home: barra sottile che compare dopo la copertina (solo desktop) */
+.ph--float{display:none}
+@media(min-width:900px){
+  .ph--float{display:block;position:fixed;top:0;left:0;right:0;z-index:1002;transform:translateY(-100%);visibility:hidden;
+    transition:transform .25s ease,visibility 0s linear .25s;box-shadow:0 6px 18px rgba(16,51,74,.18)}
+  body.lp-past .ph--float{transform:none;visibility:visible;transition:transform .25s ease,visibility 0s}
+  body.lp-past .burger--lp,body.lp-past .menu--lp{display:none}
+  .ph--float .ph-in{padding-top:10px;padding-bottom:10px}
+  .ph--float .ph-logo img{width:160px}
+  /* vecchio modello: la barra del menu resta in alto */
+  .bar{position:sticky;top:0;z-index:40;background:var(--paper)}
+  [id]{scroll-margin-top:84px}
+}
+body{height:auto;min-height:100%}
