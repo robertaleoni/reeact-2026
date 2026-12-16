@@ -860,3 +860,28 @@
   document.body.appendChild(a);
   document.body.classList.add('has-wa');
 })();
+
+/* Desktop menu: "Who we help" / "Per chi" dropdown. Click or Enter opens it, Escape or a click elsewhere closes it */
+(function(){
+  var dds=document.querySelectorAll('.nav-dd');
+  if(!dds.length) return;
+  function close(dd,focus){
+    var b=dd.querySelector('.nav-dd-btn'), m=dd.querySelector('.nav-dd-menu');
+    dd.classList.remove('open'); b.setAttribute('aria-expanded','false'); m.hidden=true;
+    if(focus) b.focus();
+  }
+  [].forEach.call(dds,function(dd){
+    var b=dd.querySelector('.nav-dd-btn'), m=dd.querySelector('.nav-dd-menu');
+    b.addEventListener('click',function(e){
+      e.stopPropagation();
+      var open=!dd.classList.contains('open');
+      [].forEach.call(dds,function(o){ if(o!==dd) close(o); });
+      dd.classList.toggle('open',open); b.setAttribute('aria-expanded',String(open)); m.hidden=!open;
+    });
+    dd.addEventListener('keydown',function(e){ if(e.key==='Escape'&&dd.classList.contains('open')) close(dd,true); });
+    dd.addEventListener('focusout',function(e){ if(!dd.contains(e.relatedTarget)) close(dd); });
+  });
+  document.addEventListener('click',function(e){
+    [].forEach.call(dds,function(dd){ if(!dd.contains(e.target)) close(dd); });
+  });
+})();
