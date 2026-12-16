@@ -849,3 +849,10 @@ a.hsvc:hover i { text-decoration:underline }
 .hsvc-link{margin-top:auto;padding-top:8px;font-size:.86rem;font-weight:600;color:var(--blue);text-decoration:none}
 .hsvc-link:hover{text-decoration:underline}
 @media(min-width:700px){ .hsvc:last-child .hsvc-link{margin:0 0 0 auto;padding:0} }
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:0 0 8px}
+.rev{margin:0;padding:22px 22px 18px;background:var(--paper);border:1px solid var(--line);border-radius:4px;display:flex;flex-direction:column;gap:14px}
+.rev blockquote{margin:0;font-family:var(--serif);font-size:1.05rem;line-height:1.5;color:var(--ink)}
+.rev blockquote::before{content:"\201C";display:block;font-size:2.2rem;line-height:.8;color:var(--brass);margin-bottom:6px}
+.rev figcaption{margin-top:auto;font-size:.86rem;color:var(--body)}
+.rev figcaption b{display:block;color:var(--ink);font-weight:600}
