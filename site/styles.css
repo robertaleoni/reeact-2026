@@ -815,3 +815,32 @@ a.hsvc:hover i { text-decoration:underline }
 .txt-link { color:var(--ink); font-weight:600; text-decoration:underline; text-underline-offset:4px; text-decoration-thickness:1px }
 .txt-link:hover { color:var(--brass) }
 .svc-note b { color:var(--ink) }
+
+/* ===== UX pass 16 dic: legibility, price tiles, mobile cover ===== */
+/* small mono labels: larger and darker */
+.kicker{font-size:.74rem;letter-spacing:.16em}
+.fine{font-size:.76rem;color:var(--body)}
+.sf-c{font-size:.76rem;color:var(--body)}
+.sf-c a{color:var(--body)}
+.lp-foot{font-size:.7rem;color:#DCE8F0}
+.guide .g-k{font-size:.72rem}
+/* price tiles: three equal, the quoted-individually one as a slim row */
+@media(min-width:700px){
+  .svc-grid{grid-template-columns:repeat(3,1fr)}
+  .hsvc:last-child{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:6px 18px}
+  .hsvc:last-child i{margin:0 0 0 auto;padding:0}
+}
+.svc-grid + .svc-note{max-width:72ch;font-size:.92rem;color:var(--body);line-height:1.6}
+/* stats: stronger contrast on the small labels */
+.stats span{color:rgba(255,255,255,.92)}
+/* mobile cover: shorter and more legible */
+@media(max-width:640px){
+  .lp-scrim{background:linear-gradient(180deg,rgba(12,34,52,.55) 0%,rgba(12,34,52,.62) 45%,rgba(12,34,52,.82) 100%)}
+  .lp-body{padding-top:3vh}
+  .lp-body p{text-shadow:0 1px 2px rgba(0,0,0,.35)}
+  .lp-abroad{margin-top:14px;padding:11px 14px}
+  .lp-go{margin-top:20px}
+  .lp-foot{display:none}
+  .lp-badges{padding-bottom:28px}
+}
+@media(max-width:640px){ .landing{min-height:auto} }
