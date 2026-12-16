@@ -62,12 +62,12 @@
 <div class="stage">
 <section class="view on">
 <p class="kicker">Prenotazione</p>
-<h1 class="h1-page">Prenota il check-in o il check-out</h1>
+<h1 class="h1-page">Prenota un appuntamento</h1>
 <p class="lead">Scegli una data e un orario. È una richiesta, non uno slot confermato: lo verifichiamo con il proprietario o l'agenzia e ti rispondiamo.</p>
 <form class="bk form" id="bkForm" action="https://formspree.io/f/xbgyrgqy" method="POST">
   <input type="hidden" name="_subject" value="Booking request — reeactinventories.com">
   <input type="hidden" name="form" value="booking">
-  <fieldset><legend class="bk-step">Quale appuntamento?</legend><div class="wiz-opts bk-kinds"><label class="opt"><input type="radio" name="visit" value="Check-in"><span>Check-in</span></label><label class="opt"><input type="radio" name="visit" value="Check-out" checked><span>Check-out</span></label></div></fieldset>
+  <fieldset><legend class="bk-step">Quale appuntamento?</legend><div class="wiz-opts bk-kinds"><label class="opt"><input type="radio" name="visit" value="Check-in"><span>Check-in</span></label><label class="opt"><input type="radio" name="visit" value="Check-out" checked><span>Check-out</span></label><label class="opt"><input type="radio" name="visit" value="Inventory"><span>Inventario</span></label><label class="opt"><input type="radio" name="visit" value="Interim inspection"><span>Ispezione intermedia</span></label></div></fieldset>
   <p class="bk-step" id="bkDateLabel" hidden>Scegli una data</p>
   <div class="cal" id="bkCal" hidden></div>
   <div class="field" id="bkDateField"><label for="bkDate">Scegli una data</label><input id="bkDate" name="date" type="date" required></div>
