@@ -943,3 +943,4 @@ body.has-wa .ital{bottom:88px}
 .hsvc-q{margin:0;font-size:.95rem;color:var(--body);line-height:1.5}
 .hsvc-q b{font-weight:600;color:var(--ink)}
 @media(min-width:700px){ .hsvc--row{align-items:center} }
+@media(min-width:700px){ .hsvc:last-child:not(.hsvc--row){grid-column:auto;flex-direction:column;align-items:stretch;flex-wrap:nowrap;gap:6px} }
