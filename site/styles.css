@@ -792,3 +792,15 @@ body.lp-past .menu--lp { position:fixed; z-index:1001; top:70px; right:14px }
   .guide-band .guide { grid-template-columns:1fr }
   .guide-band .guide > .g-ask, .guide-band .guide > .g-done { grid-column:1; grid-row:auto }
 }
+
+/* ---------- homepage services: clickable tiles and clear actions ---------- */
+a.hsvc { text-decoration:none; transition:background .15s }
+a.hsvc:hover { background:#F4F7FA }
+.hsvc i { font-style:normal; margin-top:auto; padding-top:8px; font-size:.86rem; font-weight:600; color:var(--blue) }
+a.hsvc:hover i { text-decoration:underline }
+.svc-foot { display:flex; flex-wrap:wrap; align-items:flex-start; justify-content:space-between; gap:12px 28px; margin-top:14px }
+.svc-foot .svc-note { margin:0; flex:1 1 320px }
+.offer-chip { margin:0; padding:10px 14px; border:1px solid #E4DCCB; border-left:3px solid var(--brass);
+  background:#F7F3EA; border-radius:3px; font-size:.88rem; color:var(--body) }
+.offer-chip b { color:var(--ink); display:block }
+.svc-cta { display:flex; flex-wrap:wrap; gap:11px; margin-top:20px }
