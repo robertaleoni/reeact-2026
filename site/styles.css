@@ -1178,3 +1178,18 @@ body{height:auto;min-height:100%}
   .bar h2{display:block}
 }
 @media(min-width:1400px){.bar .nav{flex-wrap:nowrap;gap:16px}}
+
+/* ===== Pagine Per chi (agenzie, proprietari, inquilini) ===== */
+.pg--pa .ab-hero .tabs{justify-content:center;margin:28px 0 0}
+.pa-actions{max-width:52rem;margin:var(--sp-sec) auto 0}
+.pa-actions .tcards{margin:0;grid-template-columns:1fr 1fr;gap:var(--sp-card)}
+.pa-actions .tcard{flex-direction:column;align-items:flex-start;background:#fff;border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:6px;padding:24px}
+.pa-actions .tcard div{flex:0 0 auto}
+.pa-svc{margin-top:var(--sp-sec);text-align:center}
+.pa-svc .home-k{margin-top:0}
+.pa-svc .home-h{margin-bottom:var(--sp-title)}
+.pa-list{max-width:52rem;margin:0 auto;text-align:left}
+.pa-list .sec-more{text-align:center;margin-top:24px}
+@media(max-width:700px){.pa-actions .tcards{grid-template-columns:1fr}}
+.pa-actions .tcard div{flex:1 0 auto}
+.pa-actions .tcard .btn{margin-top:18px}
