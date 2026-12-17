@@ -1210,3 +1210,12 @@ body{height:auto;min-height:100%}
 .pa-faq-list .qa[open] summary::after{content:"\2212"}
 .pa-faq .sv-more-link{margin-top:24px}
 .menu-in > a:first-of-type{margin-top:4px}
+/* Home desktop: in copertina la stessa barra delle altre pagine al posto dell'hamburger */
+.lp-nav{display:none}
+@media(min-width:1100px){
+  .lp-top .lp-nav{display:flex;margin-left:auto;text-shadow:0 1px 8px rgba(16,51,74,.55)}
+  .lp-top .lp-nav a,.lp-top .lp-nav .nav-dd-btn{color:#fff;font-size:.95rem}
+  .lp-top .lp-nav .nav-dd-menu a{color:var(--ink);text-shadow:none}
+  .lp-top .burger--lp{display:none !important}
+  .lp-top .lang{margin-left:12px}
+}
