@@ -1193,3 +1193,19 @@ body{height:auto;min-height:100%}
 @media(max-width:700px){.pa-actions .tcards{grid-template-columns:1fr}}
 .pa-actions .tcard div{flex:1 0 auto}
 .pa-actions .tcard .btn{margin-top:18px}
+/* Per agenzie: sezioni aggiunte */
+.pa-why .home-k,.pa-rr .home-k,.pa-how .home-k,.pa-faq .home-k{margin-top:0}
+.pa-why .home-h,.pa-rr .home-h,.pa-how .home-h,.pa-faq .home-h{margin-bottom:var(--sp-title)}
+.pa-rr{margin-top:var(--sp-sec);text-align:center}
+.pa-rr-text{max-width:44rem;margin:0 auto;text-align:left}
+.pa-rr-text p{margin:0 0 16px;font-size:1.02rem;line-height:1.7;color:var(--body)}
+.pa-rr-text b{color:var(--ink)}
+.pa-how-list{grid-template-columns:repeat(2,1fr)}
+@media(max-width:820px){.pa-how-list{grid-template-columns:1fr}}
+.pa-faq{margin-top:var(--sp-sec);text-align:center}
+.pa-faq-list{max-width:52rem;margin:0 auto;text-align:left;border-top:1px solid var(--line)}
+.pa-faq-list .qa summary{cursor:pointer;padding:18px 0;font-family:var(--serif);font-size:1.12rem;color:var(--ink);list-style:none}
+.pa-faq-list .qa summary::-webkit-details-marker{display:none}
+.pa-faq-list .qa summary::after{content:"+";float:right;color:var(--blue);font-family:var(--sans)}
+.pa-faq-list .qa[open] summary::after{content:"\2212"}
+.pa-faq .sv-more-link{margin-top:24px}
