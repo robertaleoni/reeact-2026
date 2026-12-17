@@ -1287,3 +1287,5 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
 .pr-grid .pcard{padding-bottom:10px}
 .pr-over{margin:var(--sp-card) auto 0;font-size:1rem;color:var(--ink)}
 .pr-over .txt-link{margin-left:6px}
+.pr-trade{border-top:0}
+.pr-trade .pr-trade-fine{color:#B9CCDA !important}
