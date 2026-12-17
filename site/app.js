@@ -847,7 +847,7 @@
 (function () {
   if (document.querySelector('.wa-fab')) return;
   /* not on the booking and contact pages: the number is already there */
-  if (/\/(book|contact|prenota|contatti)(\.html)?\/?$/.test(location.pathname)) return;
+  if (/\/(book|contact|quote|prenota|contatti|preventivo)(\.html)?\/?$/.test(location.pathname)) return;
   var it = (document.documentElement.lang || '').indexOf('it') === 0;
   var a = document.createElement('a');
   a.className = 'wa-fab';

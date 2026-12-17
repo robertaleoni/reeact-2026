@@ -1171,13 +1171,13 @@ body{height:auto;min-height:100%}
 .nav-dd-menu a[aria-current="page"]{font-weight:600;border-bottom:0}
 
 /* Vecchio modello (colonna laterale): la barra resta su una riga solo da 1400px; sotto, hamburger */
-@media(min-width:900px) and (max-width:1399px){
+@media(min-width:900px) and (max-width:1519px){
   .bar .nav{display:none}
   .bar .burger{display:flex !important}
   .bar ~ .menu:not([hidden]),.bar + .menu:not([hidden]){display:block !important}
   .bar h2{display:block}
 }
-@media(min-width:1400px){.bar .nav{flex-wrap:nowrap;gap:16px}}
+@media(min-width:1520px){.bar .nav{flex-wrap:nowrap;gap:16px}}
 
 /* ===== Pagine Per chi (agenzie, proprietari, inquilini) ===== */
 .pg--pa .ab-hero .tabs{justify-content:center;margin:28px 0 0}
@@ -1290,3 +1290,36 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
 .pr-trade{border-top:0}
 .pr-trade .pr-trade-fine{color:#B9CCDA !important}
 .pr-calc{gap:22px}
+.pg--qt .qt-tool{margin-top:calc(var(--sp-title) + 12px)}
+.pg--qt .est > .kicker,.pg--qt .est > .est-h{display:none}
+.pg--qt .qt-talk a{color:var(--ink)}
+.pg--qt .qt-form{padding-top:calc(var(--sp-title) + 8px)}
+
+/* ---- Contact page on the new template ---- */
+.ct-cards{grid-template-columns:repeat(4,minmax(0,1fr));max-width:74rem;margin:var(--sp-title) auto 0}
+.ct-card h3{margin:0 0 8px;font-family:var(--mono);font-weight:400;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.ct-card p{margin:0;font-size:1.02rem;line-height:1.6;color:var(--ink)}
+.ct-card a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.ct-quote{max-width:52rem;margin:var(--sp-sec) auto 0;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px clamp(22px,4vw,40px);border:1px solid var(--line);border-top:3px solid var(--brass);border-radius:6px;background:#fff}
+.ct-quote h2{margin:0 0 6px;font-family:var(--serif);font-weight:400;font-size:1.4rem;color:var(--ink)}
+.ct-quote p{margin:0;font-size:1rem;color:var(--body)}
+.ct-quote .btn{flex:0 0 auto}
+.pg--ct .ct-form{max-width:40rem;margin:var(--sp-sec) auto 0;text-align:center}
+.pg--ct .ct-form .home-k{margin-top:0}
+.pg--ct .ct-form .home-h{margin-bottom:var(--sp-title)}
+.pg--ct .ct-form .form{text-align:left;max-width:none}
+.ct-priv{max-width:52rem;margin:32px auto var(--sp-sec)}
+@media(max-width:1000px){.ct-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.ct-cards{grid-template-columns:1fr}.ct-quote{flex-direction:column;align-items:flex-start}}
+
+/* ---- "Get a quote": the one highlighted item in the menu ---- */
+.ph-nav a.nav-cta,.nav a.nav-cta{padding:7px 14px;border:1.5px solid #C9A85C;border-radius:4px;color:#fff;font-weight:600;background:transparent;transition:background .15s,color .15s}
+.ph-nav a.nav-cta:hover,.ph-nav a.nav-cta[aria-current="page"]{background:#C9A85C;color:var(--ink);border-bottom-color:#C9A85C}
+.lp-top .lp-nav a.nav-cta{color:#fff;background:rgba(16,51,74,.35);text-shadow:none}
+.lp-top .lp-nav a.nav-cta:hover{background:#C9A85C;color:var(--ink)}
+.nav a.nav-cta{color:var(--blue);border-color:var(--blue)}
+.nav a.nav-cta:hover,.nav a.nav-cta[aria-current="page"]{background:var(--blue);color:#fff}
+.ph-nav{align-items:center}
+.menu-in a.menu-cta{color:var(--blue);font-weight:600}
+.ct-card a{overflow-wrap:anywhere}
+.ct-priv .privacy{max-width:none}

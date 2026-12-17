@@ -92,6 +92,13 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
+    <loc>https://reeactinventories.com/quote.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/quote.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/preventivo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/quote.html"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
     <loc>https://reeactinventories.com/it/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/"/>
@@ -166,6 +173,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/contact.html"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/contatti.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/contact.html"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reeactinventories.com/it/preventivo.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/quote.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/preventivo.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/quote.html"/>
     <changefreq>monthly</changefreq>
   </url>
   <url>
