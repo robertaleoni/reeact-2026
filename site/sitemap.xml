@@ -168,4 +168,16 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/contact.html"/>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://reeactinventories.com/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://reeactinventories.com/it/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/privacy.html"/>
+  </url>
 </urlset>

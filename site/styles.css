@@ -1231,3 +1231,14 @@ details.svc-card summary.item b + span{font-size:.97rem}
 .guide .g-k{color:var(--blue);font-size:.86rem;letter-spacing:.12em}
 .guide .g-p{font-size:1rem}
 .guide .fine{font-family:var(--sans);font-size:.85rem;line-height:1.55;letter-spacing:0;color:var(--body)}
+/* Privacy */
+.pv-body{max-width:46rem;margin:var(--sp-sec) auto 0}
+.pv-sec{margin:0 0 36px}
+.pv-sec h2{font-family:var(--serif);font-weight:400;font-size:1.45rem;color:var(--ink);margin:0 0 12px}
+.pv-sec p,.pv-sec li{font-size:1rem;line-height:1.7;color:var(--body)}
+.pv-sec ul{margin:10px 0;padding-left:20px}
+.pv-sec li{margin:0 0 8px}
+.pv-sec a{color:var(--blue)}
+mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-size:.88em}
+.g-privacy{margin:8px 0 0;font-size:.85rem;line-height:1.55;color:var(--body)}
+.g-privacy a{color:var(--blue)}
