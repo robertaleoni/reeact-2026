@@ -1250,3 +1250,9 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
 .fq-list .audpanel{border-top:1px solid var(--line);padding-top:24px}
 .fq-list .audpanel[hidden]{display:none}
 .fq-list .sec-h{text-transform:none;letter-spacing:-.005em}
+/* Riquadro "dall'estero / dall'Italia" più in evidenza */
+.pa-abroad{max-width:52rem;background:var(--ink);border:0;border-radius:8px;padding:44px clamp(24px,5vw,64px);box-shadow:0 14px 34px rgba(16,51,74,.18)}
+.pa-abroad .pa-abroad-k{display:block;font-family:var(--mono);font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:#C9A85C;margin:0 0 12px}
+.pa-abroad h2{color:#fff;font-size:1.75rem;margin-bottom:14px}
+.pa-abroad p{color:#D5E2EC;font-size:1.05rem}
+.pa-abroad .txt-link{display:inline-block;margin-top:20px;color:#fff;border-bottom-color:#C9A85C}

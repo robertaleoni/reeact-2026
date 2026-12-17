@@ -697,7 +697,7 @@
   });
   function known(v){ return !!v && panels.some(function(p){ return p.dataset.aud === v; }); }
   var start='agents';
-  try { var saved=sessionStorage.getItem('aud'); if(known(saved)) start=saved; } catch(e){}
+  /* always open on agents (Roberta 17 dic); a #hash in the link still picks a tab */
   var fromLink=(location.hash||'').slice(1);
   if(known(fromLink)) start=fromLink;
   if(!known(start)) start='agents';
