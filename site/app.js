@@ -9,6 +9,7 @@
       var open=m.hasAttribute('data-open');
       if(open){ m.removeAttribute('data-open'); m.hidden=true; b.setAttribute('aria-expanded','false'); }
       else { m.setAttribute('data-open','1'); m.hidden=false; b.setAttribute('aria-expanded','true'); }
+      document.body.classList.toggle('menu-open', !open);
     });
   });
 
