@@ -1438,3 +1438,7 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
 .consent a{color:var(--blue);text-decoration:underline}
 /* Calcolatore: "Indietro" su una riga sua, sotto il pulsante */
 .wiz-back{display:block}
+
+/* Footer senza elenco pagine (doppione del menu): marchio + contatti */
+.sf-cols{grid-template-columns:1.6fr 1fr}
+@media(max-width:640px){.sf-cols{grid-template-columns:1fr}}
