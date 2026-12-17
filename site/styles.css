@@ -1323,3 +1323,7 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
 .menu-in a.menu-cta{color:var(--blue);font-weight:600}
 .ct-card a{overflow-wrap:anywhere}
 .ct-priv .privacy{max-width:none}
+
+/* ---- Booking and review pages on the new template (wrapper only) ---- */
+.pg--bk .bk-body,.pg--rv .rv-body{max-width:40rem;margin:calc(var(--sp-title) + 8px) auto var(--sp-sec)}
+.pg--bk .form,.pg--rv .form{max-width:none}
