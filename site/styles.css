@@ -1220,3 +1220,6 @@ body{height:auto;min-height:100%}
   .lp-top .lang{margin-left:12px}
 }
 .svc-h{font-size:.76rem;letter-spacing:.14em;margin:22px 0 10px}
+/* Fisarmoniche servizi: titoli e sottotitoli più grandi (Roberta 17 dic) */
+details.svc-card summary.item b{font-size:1.16rem}
+details.svc-card summary.item b + span{font-size:.97rem}
