@@ -1376,3 +1376,15 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
   .ph + .menu a.menu-sub[aria-current="page"],.menu--lp a.menu-sub[aria-current="page"]{color:#C9A85C !important}
   .ph + .menu a.menu-sub + a:not(.menu-sub),.menu--lp a.menu-sub + a:not(.menu-sub){margin-top:8px;border-top:1px solid rgba(255,255,255,.1)}
 }
+
+/* ---- Final blue band on phones: centred, tidy, one full-width button ---- */
+.nw{white-space:nowrap}
+.cta-band h2{text-wrap:balance}
+@media(max-width:640px){
+  .cta-band{flex-direction:column;align-items:stretch;text-align:center;gap:22px;padding:34px 24px}
+  .cta-band > div:first-child{flex:none}
+  .cta-band h2{font-size:1.5rem;line-height:1.25;margin-bottom:10px}
+  .cta-band p{margin:0 auto;font-size:1rem;line-height:1.6}
+  .cta-band .cta-act{display:flex;flex-direction:column;align-items:stretch}
+  .cta-band .btn{width:100%;justify-content:center;text-align:center}
+}
