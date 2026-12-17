@@ -1227,3 +1227,7 @@ details.svc-card summary.item b + span{font-size:.97rem}
 .pa-guides{margin-top:40px}
 .pa-guides-list{max-width:52rem;margin:0 auto;display:grid;gap:var(--sp-card)}
 .pa-guides .guide{margin:0;max-width:none}
+/* Riquadri guida: stessi caratteri del resto del sito (17 dic) */
+.guide .g-k{color:var(--blue);font-size:.86rem;letter-spacing:.12em}
+.guide .g-p{font-size:1rem}
+.guide .fine{font-family:var(--sans);font-size:.85rem;line-height:1.55;letter-spacing:0;color:var(--body)}
