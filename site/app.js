@@ -318,7 +318,7 @@
   var T=it
     ? {back:'Indietro', step:'Domanda %1 di %2', again:'Ricomincia', go:'Continua',
        when:'Quando ti serve?', skip:'Non lo so ancora',
-       sunNote:'Domeniche e giorni festivi prevedono un supplemento di £50 e quelle date sono evidenziate. Le visite prima delle 9 o dopo le 18 costano £25 in più: diccelo e lo aggiungiamo al preventivo.',
+       sunNote:'Domeniche e festivi hanno un supplemento di £50 e sono evidenziati nel calendario. Le visite prima delle 9 o dopo le 18 costano £25 in più: diccelo e lo aggiungiamo al preventivo.',
        slot:'Scegli un orario', slots:['Mattina, 9–12','Pomeriggio, 12–15','Tardo pomeriggio, 15–18'],
        bh:'Giorno festivo +£50', sunday:'Domenica +£50',
        where:'Indirizzo o postcode dell’immobile', email:'La tua email',
