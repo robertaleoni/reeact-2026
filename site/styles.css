@@ -1442,3 +1442,14 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
 /* Footer senza elenco pagine (doppione del menu): marchio + contatti */
 .sf-cols{grid-template-columns:1.6fr 1fr}
 @media(max-width:640px){.sf-cols{grid-template-columns:1fr}}
+.cal-note{font-family:var(--sans);letter-spacing:0;font-size:.85rem;line-height:1.55}
+
+/* Desktop: pagina preventivo centrata su una colonna leggibile, come Contatti */
+@media(min-width:900px){
+  .pg--qt .qt-tool,.pg--qt > .qt-incl,.pg--qt .qt-form,.pg--qt .qt-talk{max-width:44rem;margin-left:auto;margin-right:auto}
+  .pg--qt .qt-tool .wiz-opts{max-width:none}
+  .pg--qt .qt-seo{max-width:48rem;margin-left:auto;margin-right:auto}
+}
+/* Contatti: l'email non va spezzata a metà */
+.ct-card a[href^="mailto:"]{white-space:nowrap;font-size:.86rem}
+@media(min-width:1001px) and (max-width:1180px){.ct-card a[href^="mailto:"]{font-size:.82rem}}
