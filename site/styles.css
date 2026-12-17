@@ -1367,3 +1367,12 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
 .pg--qt .pa-faq-list .qa:last-child{border-bottom:1px solid var(--line)}
 .pg--qt .qt-h{font-family:var(--serif) !important;font-weight:400 !important;font-size:1.6rem !important}
 .pg--qt .qt-p{margin-bottom:26px}
+/* "Who we help" sits after Services, as on the desktop bar: label plus three indented sub-links */
+@media(max-width:1099px){
+  .ph + .menu .menu-k ~ a,.menu--lp .menu-k ~ a{font-family:var(--serif);font-size:1.18rem;color:#fff;padding:10px 0}
+  .ph + .menu .menu-k ~ a[aria-current="page"],.menu--lp .menu-k ~ a[aria-current="page"]{color:#C9A85C}
+  .ph + .menu .menu-k--in,.menu--lp .menu-k--in{margin:14px 0 0;padding-left:16px;font-size:.7rem}
+  .ph + .menu a.menu-sub,.menu--lp a.menu-sub{font-family:var(--sans) !important;font-size:1rem !important;color:#D5E2EC !important;padding:9px 0 9px 16px !important;border-left:2px solid rgba(201,168,92,.5);border-bottom:0 !important}
+  .ph + .menu a.menu-sub[aria-current="page"],.menu--lp a.menu-sub[aria-current="page"]{color:#C9A85C !important}
+  .ph + .menu a.menu-sub + a:not(.menu-sub),.menu--lp a.menu-sub + a:not(.menu-sub){margin-top:8px;border-top:1px solid rgba(255,255,255,.1)}
+}
