@@ -1242,3 +1242,11 @@ details.svc-card summary.item b + span{font-size:.97rem}
 mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-size:.88em}
 .g-privacy{margin:8px 0 0;font-size:.85rem;line-height:1.55;color:var(--body)}
 .g-privacy a{color:var(--blue)}
+/* Domande frequenti sul nuovo modello */
+.pg--fq .ab-hero .tabs{justify-content:center;margin:28px 0 0}
+.fq-body{margin-top:48px}
+.fq-list{border-top:0}
+.fq-list .sec-h{font-family:var(--serif);font-weight:400;font-size:1.45rem;color:var(--ink);margin:0 0 8px;text-align:left;scroll-margin-top:100px}
+.fq-list .audpanel{border-top:1px solid var(--line);padding-top:24px}
+.fq-list .audpanel[hidden]{display:none}
+.fq-list .sec-h{text-transform:none;letter-spacing:-.005em}
