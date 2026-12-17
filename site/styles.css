@@ -1393,3 +1393,21 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
   .ph + .menu .menu-k--in,.menu--lp .menu-k--in{font-family:var(--serif) !important;font-size:1.18rem !important;letter-spacing:0 !important;text-transform:none !important;color:#fff !important;margin:0 !important;padding:10px 0 6px !important}
   .ph + .menu a.menu-sub,.menu--lp a.menu-sub{font-family:var(--serif) !important;font-size:1.08rem !important;color:#D5E2EC !important}
 }
+
+/* ---- Footer on phones: compact, pages in two columns, tidy bottom row ---- */
+@media(max-width:640px){
+  .sitefoot--dark .sf-in{padding:36px 22px 96px}
+  .sf-cols{grid-template-columns:1fr;gap:26px}
+  .sf-slogan{margin:12px 0 14px;font-size:1rem}
+  .sf-badges img{height:26px}
+  .sf-h{margin-bottom:10px;font-size:.72rem;color:#C9A85C}
+  .sf-col ul{gap:4px}
+  .sf-col li{font-size:.95rem}
+  .sf-col li a{display:inline-block;padding:6px 0}
+  .sf-col:not(:last-child) ul{grid-template-columns:1fr 1fr;column-gap:18px}
+  .sf-area{padding-top:6px;font-size:.88rem}
+  .sf-bottom{margin-top:26px;padding-top:16px;gap:6px 18px;font-size:.8rem}
+  .sf-bottom span{flex-basis:auto;margin-right:0;order:8;width:100%}
+  .sf-bottom a{padding:4px 0}
+  .sf-legal{font-size:.74rem;line-height:1.5}
+}
