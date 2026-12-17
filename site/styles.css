@@ -1223,3 +1223,7 @@ body{height:auto;min-height:100%}
 /* Fisarmoniche servizi: titoli e sottotitoli più grandi (Roberta 17 dic) */
 details.svc-card summary.item b{font-size:1.16rem}
 details.svc-card summary.item b + span{font-size:.97rem}
+/* Guide gratuite fuori dalle fisarmoniche */
+.pa-guides{margin-top:40px}
+.pa-guides-list{max-width:52rem;margin:0 auto;display:grid;gap:var(--sp-card)}
+.pa-guides .guide{margin:0;max-width:none}
