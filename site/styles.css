@@ -1453,3 +1453,5 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
 /* Contatti: l'email non va spezzata a metà */
 .ct-card a[href^="mailto:"]{white-space:nowrap;font-size:.86rem}
 @media(min-width:1001px) and (max-width:1180px){.ct-card a[href^="mailto:"]{font-size:.82rem}}
+/* Riquadro operatori in Servizi, blu come in Tariffe */
+.pr-trade .sv-offer{color:#fff !important}
