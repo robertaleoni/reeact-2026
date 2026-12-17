@@ -1284,3 +1284,6 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
 .pr-grid .ptab--2 div{grid-template-columns:1fr 3.9rem 3.9rem;gap:8px}
 .pr-grid .ptab .prow{cursor:default}
 .pr-grid .ptab .prow:hover{background:transparent}
+.pr-grid .pcard{padding-bottom:10px}
+.pr-over{margin:var(--sp-card) auto 0;font-size:1rem;color:var(--ink)}
+.pr-over .txt-link{margin-left:6px}
