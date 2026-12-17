@@ -2,6 +2,14 @@
    Two small things: the mobile menu, and the price estimator on the contact page.
    Every page reads and works with this file blocked. */
 (function(){
+  /* While the mobile menu is open the page behind it must not scroll (iOS ignores overflow:hidden),
+     so the body is pinned where it was and put back on close */
+  var savedY=0;
+  function lockScroll(on){
+    var b=document.body;
+    if(on){ savedY=window.pageYOffset||0; b.style.top=(-savedY)+'px'; b.classList.add('menu-open'); }
+    else { b.classList.remove('menu-open'); b.style.top=''; window.scrollTo({top:savedY,left:0,behavior:'instant'}); }
+  }
   /* Every burger opens the menu it names in aria-controls (bar menu, homepage cover menu) */
   [].forEach.call(document.querySelectorAll('.burger[aria-controls]'),function(b){
     var m=document.getElementById(b.getAttribute('aria-controls'));
@@ -9,7 +17,7 @@
       var open=m.hasAttribute('data-open');
       if(open){ m.removeAttribute('data-open'); m.hidden=true; b.setAttribute('aria-expanded','false'); }
       else { m.setAttribute('data-open','1'); m.hidden=false; b.setAttribute('aria-expanded','true'); }
-      document.body.classList.toggle('menu-open', !open);
+      lockScroll(!open);
     });
   });
 

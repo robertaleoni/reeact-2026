@@ -1422,3 +1422,10 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
 @media(max-width:1099px){
   .ph + .menu .menu-in a.menu-cta[aria-current="page"],.menu--lp .menu-in a.menu-cta[aria-current="page"]{color:var(--ink) !important;font-weight:600}
 }
+
+/* Menu mobile aperto: pagina bloccata, intestazione sempre visibile con la X */
+@media(max-width:1099px){
+  body.menu-open{position:fixed;left:0;right:0;width:100%;overflow:hidden}
+  body.menu-open .ph{position:fixed;top:0;left:0;right:0;z-index:1000}
+  body.menu-open:not(.lp-past) .lp-top{position:fixed;top:0;left:0;right:0;z-index:1001;background:var(--ink)}
+}
