@@ -236,4 +236,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/viewings-and-access.html"/>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://reeactinventories.com/commercial-inspections.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/commercial-inspections.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/ispezioni-commerciali.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/commercial-inspections.html"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reeactinventories.com/it/ispezioni-commerciali.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/commercial-inspections.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/ispezioni-commerciali.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/commercial-inspections.html"/>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>
