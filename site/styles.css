@@ -1527,3 +1527,18 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
 .pa-abroad p{color:var(--body)}
 .pa-abroad .txt-link{color:var(--ink);border-bottom-color:#C9A85C}
 .pa-abroad .pr-trade-fine,.pr-trade .pr-trade-fine{color:#4A5D6E !important;font-size:.92rem;opacity:1}
+/* Top bar, refined (Roberta 18 Dec, option A) */
+@media(min-width:1100px){
+  .topbar{font-size:.82rem}
+  .tb-in{padding-top:9px;padding-bottom:9px;gap:0}
+  .tb-in>a,.tb-hours{display:inline-flex;align-items:center;gap:7px;padding:0 20px;line-height:1.2}
+  .tb-in>a:first-child{padding-left:0}
+  .tb-in>a+a,.tb-hours{border-left:1px solid rgba(255,255,255,.18)}
+  .tb-in>a{color:#E4EDF3}
+  .tb-in>a svg{color:#C9A85C;flex:none}
+  .tb-hours{color:#8FA6B7}
+  .tb-nav{gap:0}
+  .tb-nav a{padding:0 16px;line-height:1.2}
+  .tb-nav a+a{border-left:1px solid rgba(255,255,255,.18)}
+  .topbar .lang{margin-left:14px}
+}
