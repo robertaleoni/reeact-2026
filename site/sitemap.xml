@@ -194,4 +194,46 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/privacy.html"/>
   </url>
+  <url>
+    <loc>https://reeactinventories.com/new-build-snagging.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/new-build-snagging.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/snagging-nuove-costruzioni.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/new-build-snagging.html"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reeactinventories.com/it/snagging-nuove-costruzioni.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/new-build-snagging.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/snagging-nuove-costruzioni.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/new-build-snagging.html"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reeactinventories.com/photographic-reports.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/photographic-reports.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/report-fotografici.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/photographic-reports.html"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reeactinventories.com/it/report-fotografici.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/photographic-reports.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/report-fotografici.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/photographic-reports.html"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reeactinventories.com/viewings-and-access.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/viewings-and-access.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/visite-e-accessi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/viewings-and-access.html"/>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://reeactinventories.com/it/visite-e-accessi.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://reeactinventories.com/viewings-and-access.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://reeactinventories.com/it/visite-e-accessi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://reeactinventories.com/viewings-and-access.html"/>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>
