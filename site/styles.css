@@ -1469,3 +1469,24 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
 .svc-spec a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(201,168,92,.8)}
 .svc-more-lk{margin:18px 0 0}
 .svc-spec{justify-content:flex-start;text-align:left;margin-left:0;margin-right:0;max-width:none}
+
+/* Top utility bar (desktop only) */
+.topbar{display:none}
+@media(min-width:1100px){
+  .topbar{display:block;background:#0B1C2B;border-bottom:1px solid rgba(255,255,255,.06);font-size:.8rem;line-height:1}
+  .tb-in{max-width:74rem;margin:0 auto;display:flex;align-items:center;gap:20px;padding:7px clamp(22px,4vw,56px)}
+  .topbar a{color:#C9D8E3;text-decoration:none}
+  .topbar a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+  .topbar a[aria-current="page"]{color:#C9A85C}
+  .tb-nav{margin-left:auto;display:flex;gap:20px}
+  .topbar .lang{margin-left:6px;border-color:rgba(255,255,255,.25)}
+  .topbar .lang a{padding:4px 9px;font-size:.66rem}
+  .topbar .lang a:hover{text-decoration:none}
+  .topbar .lang a[aria-current="true"]{color:#fff}
+  .ph .lang,.lp-top .lang{display:none}
+  .ph-logo img{width:205px}
+  .ph--float .ph-logo img{width:190px}
+  .ph-nav{gap:24px}
+  .landing .topbar{background:rgba(9,24,38,.55);border-bottom-color:rgba(255,255,255,.12)}
+}
+@media(min-width:1100px){.landing .tb-in{max-width:none}}
