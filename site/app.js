@@ -894,3 +894,12 @@
     [].forEach.call(dds,function(dd){ if(!dd.contains(e.target)) close(dd); });
   });
 })();
+
+/* Show the language switch in the sticky bar once the top utility bar has scrolled away */
+(function(){
+  var tb=document.querySelector('.topbar');
+  if(!tb || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function(es){
+    document.body.classList.toggle('tb-gone', !es[0].isIntersecting);
+  }).observe(tb);
+})();
