@@ -1542,3 +1542,16 @@ mark.todo{background:#FFF1C2;color:#7A5E1F;padding:0 4px;border-radius:3px;font-
   .tb-nav a+a{border-left:1px solid rgba(255,255,255,.18)}
   .topbar .lang{margin-left:14px}
 }
+
+/* Services: clickable link + dropdown with all services, in two groups */
+.nav-dd--split{gap:4px}
+.nav-dd-btn--icon{padding:6px 4px;gap:0}
+.ph-nav .nav-dd-link[data-current]{color:#fff;border-bottom:1.5px solid #C9A85C}
+.nav-dd--split .nav-dd-menu{min-width:260px;padding:10px 0}
+.nav-dd-k{margin:6px 0 2px;padding:6px 18px 4px;font-family:var(--sans);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#8A6D2B}
+.nav-dd-k + a{margin-top:0}
+.nav-dd-menu a + .nav-dd-k{margin-top:8px;padding-top:12px;border-top:1px solid rgba(16,51,74,.10)}
+.lp-top .lp-nav .nav-dd-k{text-shadow:none}
+.sv-card{scroll-margin-top:96px}
+.sv-card h3 a{color:inherit;text-decoration:none}
+.sv-card h3 a:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-color:#C9A85C}
